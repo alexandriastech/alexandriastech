@@ -6,6 +6,4 @@ It looks like you've found my GitHub. It's a work in progress.
 
 💼 I am currently working as a Security Analyst
 
-🖇️ Get a feel of my work on my [Linkedin](https://www.linkedin.com/in/alexandriapigram/)
-
 
